@@ -16,14 +16,18 @@ nav a:hover, nav a.active { background: var(--bg-hover); color: var(--text-main)
 main { background: linear-gradient(180deg, #1f2a22 0%, var(--bg-dark) 260px); margin: 8px 8px 0 0; border-radius: 10px; padding: 28px; overflow-y: auto; }
 h1 { font-size: 1.9rem; margin-bottom: 6px; }
 .subtitle { color: var(--text-sub); margin-bottom: 24px; font-size: 0.95rem; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 18px; }
-.card { background: var(--bg-card); padding: 16px; border-radius: 8px; transition: background 0.2s; cursor: pointer; position: relative; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 18px; }
+.card { background: var(--bg-card); padding: 16px; border-radius: 8px; transition: background 0.2s; position: relative; }
 .card:hover { background: var(--bg-hover); }
-.cover { width: 100%; aspect-ratio: 1; border-radius: 6px; background: linear-gradient(135deg, #1db954, #191414); margin-bottom: 12px; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: bold; }
+.cover { width: 100%; aspect-ratio: 1; border-radius: 6px; background: var(--bg-hover); margin-bottom: 12px; overflow: hidden; }
+.cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .card h3 { font-size: 1rem; margin-bottom: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .card p { color: var(--text-sub); font-size: 0.85rem; }
-.play-btn { margin-top: 10px; background: var(--green); color: #000; border: none; padding: 7px 14px; border-radius: 20px; font-weight: 700; cursor: pointer; font-size: 0.8rem; }
+.actions { display: flex; align-items: center; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+.play-btn { background: var(--green); color: #000; border: none; padding: 7px 14px; border-radius: 20px; font-weight: 700; cursor: pointer; font-size: 0.8rem; }
 .play-btn:hover { transform: scale(1.04); }
+.spotify-link { color: var(--text-main); background: #2a2a2a; text-decoration: none; padding: 7px 12px; border-radius: 20px; font-size: 0.78rem; font-weight: 600; }
+.spotify-link:hover { background: #3a3a3a; }
 footer { grid-column: 1 / -1; background: #181818; border-top: 1px solid #282828; display: flex; align-items: center; justify-content: space-between; padding: 0 24px; }
 .now-playing { display: flex; flex-direction: column; min-width: 200px; }
 .now-playing span:first-child { font-weight: 700; font-size: 0.95rem; }

@@ -26,29 +26,32 @@
     <h1>Artistas</h1>
     <p class="subtitle">Tus artistas mas escuchados</p>
     <div class="grid">
-      <div class="card" onclick="playTrack(0)">
-        <div class="cover">01</div>
-        <h3>Solo Guapo y Cachondo</h3>
-        <p>Yeyo</p>
-        <button class="play-btn">Reproducir</button>
-      </div>
-      <div class="card" onclick="playTrack(1)">
-        <div class="cover">02</div>
+      <div class="card">
+        <div class="cover" onclick="playTrack(0)"><img src="assets/hablan_mal_de_mi.jpg" alt="Hablan Mal de Mi"></div>
         <h3>Hablan Mal de Mi</h3>
         <p>Yandel</p>
-        <button class="play-btn">Reproducir</button>
+        <div class="actions">
+          <button class="play-btn" onclick="playTrack(0)">Reproducir</button>
+          <a class="spotify-link" href="https://open.spotify.com/intl-es/track/1b4pDHikv9vOImTp5DgESJ?si=866e6bc91fee4746" target="_blank" rel="noopener">Spotify</a>
+        </div>
       </div>
-      <div class="card" onclick="playTrack(2)">
-        <div class="cover">03</div>
+      <div class="card">
+        <div class="cover" onclick="playTrack(1)"><img src="assets/dont_be_dumb.jpg" alt="Don't Be Dumb"></div>
         <h3>Don't Be Dumb</h3>
         <p>A$AP Rocky</p>
-        <button class="play-btn">Reproducir</button>
+        <div class="actions">
+          <button class="play-btn" onclick="playTrack(1)">Reproducir</button>
+          <a class="spotify-link" href="https://open.spotify.com/intl-es/track/45J4avUb9Ni0bnETYaYFVJ?si=c7073fb5892e414b" target="_blank" rel="noopener">Spotify</a>
+        </div>
       </div>
-      <div class="card" onclick="playTrack(3)">
-        <div class="cover">04</div>
+      <div class="card">
+        <div class="cover" onclick="playTrack(2)"><img src="assets/luther.jpg" alt="Luther"></div>
         <h3>Luther</h3>
         <p>Kendrick Lamar</p>
-        <button class="play-btn">Reproducir</button>
+        <div class="actions">
+          <button class="play-btn" onclick="playTrack(2)">Reproducir</button>
+          <a class="spotify-link" href="https://open.spotify.com/intl-es/track/1AXsHbdIYx2OyKmdOcIL5T?si=2f70262275c5438d" target="_blank" rel="noopener">Spotify</a>
+        </div>
       </div>
     </div>
   </main>

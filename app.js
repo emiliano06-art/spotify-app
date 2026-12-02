@@ -1,8 +1,25 @@
 ﻿const tracks = [
-  { title: "Solo Guapo y Cachondo", artist: "Yeyo", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" },
-  { title: "Hablan Mal de Mi", artist: "Yandel", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" },
-  { title: "Don't Be Dumb", artist: "A$AP Rocky", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" },
-  { title: "Luther", artist: "Kendrick Lamar", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3" }
+  {
+    title: "Hablan Mal de Mi",
+    artist: "Yandel",
+    cover: "assets/hablan_mal_de_mi.jpg",
+    spotifyUrl: "https://open.spotify.com/intl-es/track/1b4pDHikv9vOImTp5DgESJ?si=866e6bc91fee4746",
+    src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
+  },
+  {
+    title: "Don't Be Dumb",
+    artist: "A$AP Rocky",
+    cover: "assets/dont_be_dumb.jpg",
+    spotifyUrl: "https://open.spotify.com/intl-es/track/45J4avUb9Ni0bnETYaYFVJ?si=c7073fb5892e414b",
+    src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
+  },
+  {
+    title: "Luther",
+    artist: "Kendrick Lamar",
+    cover: "assets/luther.jpg",
+    spotifyUrl: "https://open.spotify.com/intl-es/track/1AXsHbdIYx2OyKmdOcIL5T?si=2f70262275c5438d",
+    src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3"
+  }
 ];
 
 const audio = new Audio();
