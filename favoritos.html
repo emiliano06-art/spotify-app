@@ -8,7 +8,8 @@
 </head>
 <body>
     <aside>
-      <a href="index.html" class="brand">Spotify Web</a>
+      <a href="index.html" class="brand">Spotify</a>
+      <div class="menu-label">Menu</div>
       <nav>
         <a href="index.html">Inicio</a>
         <a href="menu.html">Menu</a>
@@ -27,48 +28,39 @@
     <p class="subtitle">Tus canciones guardadas con Me gusta</p>
     <div class="grid">
       <div class="card">
-        <div class="cover" onclick="playTrack(0)"><img src="assets/hablan_mal_de_mi.jpg" alt="Hablan Mal de Mi"></div>
+        <div class="cover" onclick="selectTrack(0)"><img src="assets/hablan_mal_de_mi.jpg" alt="Hablan Mal de Mi"></div>
         <h3>Hablan Mal de Mi</h3>
         <p>Yandel</p>
-        <div class="actions">
-          <button class="play-btn" onclick="playTrack(0)">Reproducir</button>
-          <a class="spotify-link" href="https://open.spotify.com/intl-es/track/1b4pDHikv9vOImTp5DgESJ?si=866e6bc91fee4746" target="_blank" rel="noopener">Spotify</a>
+        <div class="btn-group">
+          <button class="pill-btn" onclick="selectTrack(0)">Play</button>
+          <button class="pill-btn" onclick="toggleFav(this)">Favorita</button>
         </div>
       </div>
       <div class="card">
-        <div class="cover" onclick="playTrack(1)"><img src="assets/dont_be_dumb.jpg" alt="Don't Be Dumb"></div>
+        <div class="cover" onclick="selectTrack(1)"><img src="assets/dont_be_dumb.jpg" alt="Don't Be Dumb"></div>
         <h3>Don't Be Dumb</h3>
         <p>A$AP Rocky</p>
-        <div class="actions">
-          <button class="play-btn" onclick="playTrack(1)">Reproducir</button>
-          <a class="spotify-link" href="https://open.spotify.com/intl-es/track/45J4avUb9Ni0bnETYaYFVJ?si=c7073fb5892e414b" target="_blank" rel="noopener">Spotify</a>
+        <div class="btn-group">
+          <button class="pill-btn" onclick="selectTrack(1)">Play</button>
+          <button class="pill-btn" onclick="toggleFav(this)">Favorita</button>
         </div>
       </div>
       <div class="card">
-        <div class="cover" onclick="playTrack(2)"><img src="assets/luther.jpg" alt="Luther"></div>
+        <div class="cover" onclick="selectTrack(2)"><img src="assets/luther.jpg" alt="Luther"></div>
         <h3>Luther</h3>
         <p>Kendrick Lamar</p>
-        <div class="actions">
-          <button class="play-btn" onclick="playTrack(2)">Reproducir</button>
-          <a class="spotify-link" href="https://open.spotify.com/intl-es/track/1AXsHbdIYx2OyKmdOcIL5T?si=2f70262275c5438d" target="_blank" rel="noopener">Spotify</a>
+        <div class="btn-group">
+          <button class="pill-btn" onclick="selectTrack(2)">Play</button>
+          <button class="pill-btn" onclick="toggleFav(this)">Favorita</button>
         </div>
       </div>
     </div>
-  </main>
-    <footer>
-      <div class="now-playing">
-        <span id="track-title">Selecciona una cancion</span>
-        <span id="track-artist">Spotify Web Player</span>
-      </div>
-      <div class="controls">
-        <button id="play-pause" onclick="togglePlay()">▶</button>
-        <div class="progress-wrap">
-          <span>0:00</span>
-          <input type="range" id="seek-bar" value="0" min="0" max="100">
-          <span>3:45</span>
-        </div>
-      </div>
-    </footer>
+    <hr class="divider">
+    <section class="player-section">
+      <h2 id="now-playing-title">Reproduciendo: Hablan Mal de Mi - Yandel</h2>
+      <div id="spotify-embed-container" class="embed-box"></div>
+    </section>
     <script src="app.js"></script>
+  </main>
 </body>
 </html>
