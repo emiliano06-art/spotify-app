@@ -1,3 +1,3 @@
 ﻿# spotify-app
 
-Clon web de Spotify con flujo Gitflow.
+Clon web de Spotify.
