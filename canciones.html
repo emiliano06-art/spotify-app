@@ -1,1 +1,71 @@
-﻿<!DOCTYPE html><html lang='es'><head><meta charset='UTF-8'><title>Spotify - Canciones</title></head><body><h1>Seccion: Canciones</h1><a href='index.html'>Volver</a></body></html>
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify - Canciones</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <aside>
+      <a href="index.html" class="brand">Spotify Web</a>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="menu.html">Menu</a>
+        <a href="canciones.html">Canciones</a>
+        <a href="generos.html">Generos</a>
+        <a href="artistas.html">Artistas</a>
+        <a href="albumes.html">Albumes</a>
+        <a href="lanzamientos.html">Lanzamientos</a>
+        <a href="playlists.html">Playlists</a>
+        <a href="podcasts.html">Podcasts</a>
+        <a href="favoritos.html">Favoritos</a>
+      </nav>
+    </aside>
+  <main>
+    <h1>Canciones</h1>
+    <p class="subtitle">Catalogo principal de pistas disponibles</p>
+    <div class="grid">
+      <div class="card" onclick="playTrack(0)">
+        <div class="cover">01</div>
+        <h3>Solo Guapo y Cachondo</h3>
+        <p>Yeyo</p>
+        <button class="play-btn">Reproducir</button>
+      </div>
+      <div class="card" onclick="playTrack(1)">
+        <div class="cover">02</div>
+        <h3>Hablan Mal de Mi</h3>
+        <p>Yandel</p>
+        <button class="play-btn">Reproducir</button>
+      </div>
+      <div class="card" onclick="playTrack(2)">
+        <div class="cover">03</div>
+        <h3>Don't Be Dumb</h3>
+        <p>A$AP Rocky</p>
+        <button class="play-btn">Reproducir</button>
+      </div>
+      <div class="card" onclick="playTrack(3)">
+        <div class="cover">04</div>
+        <h3>Luther</h3>
+        <p>Kendrick Lamar</p>
+        <button class="play-btn">Reproducir</button>
+      </div>
+    </div>
+  </main>
+    <footer>
+      <div class="now-playing">
+        <span id="track-title">Selecciona una cancion</span>
+        <span id="track-artist">Spotify Web Player</span>
+      </div>
+      <div class="controls">
+        <button id="play-pause" onclick="togglePlay()">▶</button>
+        <div class="progress-wrap">
+          <span>0:00</span>
+          <input type="range" id="seek-bar" value="0" min="0" max="100">
+          <span>3:45</span>
+        </div>
+      </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
